@@ -5,7 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:logging/logging.dart';
 import 'package:provider/provider.dart';
 import 'package:spotify_clone/config/app_config.dart';
-import 'package:spotify_clone/config/dependencies.dart';
+import 'package:spotify_clone/providers/providers.dart';
 import 'package:spotify_clone/firebase_options.dart';
 import 'package:spotify_clone/main.dart';
 

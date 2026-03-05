@@ -24,16 +24,16 @@ List<SingleChildWidget> buildProviders(AppConfig config) {
       },
     ),
 
-    ChangeNotifierProxyProvider<AuthRepository, LoginViewmodel>(
-      create: (context) =>
-          LoginViewmodel(repository: context.read<AuthRepository>()),
-      update: (_, repo, previous) => previous!..updateRepository(repo),
-    ),
-
-    ChangeNotifierProxyProvider<AuthRepository, SignupViewmodel>(
-      create: (context) =>
-          SignupViewmodel(repository: context.read<AuthRepository>()),
-      update: (_, repo, previous) => previous!..updateRepository(repo),
-    ),
+    // ChangeNotifierProxyProvider<AuthRepository, LoginViewmodel>(
+    //   create: (context) =>
+    //       LoginViewmodel(repository: context.read<AuthRepository>()),
+    //   update: (_, repo, previous) => previous!..updateRepository(repo),
+    // ),
+    //
+    // ChangeNotifierProxyProvider<AuthRepository, SignupViewmodel>(
+    //   create: (context) =>
+    //       SignupViewmodel(repository: context.read<AuthRepository>()),
+    //   update: (_, repo, previous) => previous!..updateRepository(repo),
+    // ),
   ];
 }

@@ -7,13 +7,23 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:logging/logging.dart';
+import 'package:spotify_clone/config/app_config.dart';
 
 import 'package:spotify_clone/main.dart';
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
     // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+    await tester.pumpWidget(
+      const MainApp(
+        config: AppConfig(
+          flavor: AppFlavor.staging,
+          apiBaseUrl: 'https://staging-api.example.com',
+          logLevel: Level.INFO,
+        ),
+      ),
+    );
 
     // Verify that our counter starts at 0.
     expect(find.text('0'), findsOneWidget);

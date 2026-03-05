@@ -33,6 +33,7 @@ class MainApp extends StatelessWidget {
       // theme: AppTheme.lightTheme,
       // darkTheme: AppTheme.darkTheme,
       // themeMode: ThemeMode.system,
+      theme: ThemeData.dark(),
       routerConfig: router,
     );
   }

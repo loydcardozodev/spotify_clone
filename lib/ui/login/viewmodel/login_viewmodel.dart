@@ -4,7 +4,7 @@ import 'package:spotify_clone/util/command.dart';
 import 'package:spotify_clone/util/result.dart';
 
 class LoginViewmodel extends ChangeNotifier {
-  AuthRepositoryFirebase _authRepositoryFirebase;
+  final AuthRepositoryFirebase _authRepositoryFirebase;
 
   LoginViewmodel({required AuthRepositoryFirebase authRepositoryFirebase})
     : _authRepositoryFirebase = authRepositoryFirebase {
